@@ -71,7 +71,8 @@ html_favicon = "https://kicon.musicscience37.com/KIcon.ico"
 html_theme_options = {
     "show_prev_next": False,
     "logo": {
-        "text": html_title,
+        "image_light": "https://kicon.musicscience37.com/KLogo-vertical.svg",
+        "image_dark": "https://kicon.musicscience37.com/KLogo-vertical-dark.svg",
     },
     "pygment_light_style": "gruvbox-light",
     "pygment_dark_style": "native",

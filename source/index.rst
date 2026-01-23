@@ -69,10 +69,10 @@ MusicScience37
 ------------------
 
 本ページにも使用している私のアイコンについては
-`KIcon <https://kicon.musicscience37.com/ja/>`_
+`KIcon <https://gitlab.com/MusicScience37/kicon>`_
 を参照。
 
-.. image:: https://kicon.musicscience37.com/KIcon512.png
+.. image:: https://kicon.musicscience37.com/KIcon.svg
     :width: 120px
 
 .. toctree::
