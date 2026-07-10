@@ -23,5 +23,7 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "cSpell.enableFiletypes": ["po", "toml"],
-  "restructuredtext.pythonRecommendation.disabled": true
+  "restructuredtext.pythonRecommendation.disabled": true,
+  "python-envs.defaultEnvManager": "ms-python.python:poetry",
+  "python-envs.defaultPackageManager": "ms-python.python:poetry"
 }
