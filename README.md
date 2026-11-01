@@ -23,7 +23,7 @@ Software development as a hobby.
     : A collection of algorithms in numerical analysis implemented in C++.
   - 数値解析ノート ([GitLab](https://gitlab.com/MusicScience37Projects/numerical-analysis/numerical-analysis-note), [Mirror in GitHub](https://github.com/MusicScience37/numerical-analysis-note))
     : 数値解析で調査したことを整理するノート
-- C++ Libraries and Tools
+- C++ Libraries
   - cpp-stat-bench ([GitLab](https://gitlab.com/MusicScience37Projects/utility-libraries/cpp-stat-bench), [Mirror in GitHub](https://github.com/MusicScience37/cpp-stat-bench))
     : A benchmark library with statistical analysis and plotting capabilities in C++.
   - cpp-hash-tables ([GitLab](https://gitlab.com/MusicScience37Projects/utility-libraries/cpp-hash-tables), [Mirror in GitHub](https://github.com/MusicScience37/cpp-hash-tables))
@@ -34,15 +34,11 @@ Software development as a hobby.
     : A lightweight library for serializing MessagePack data in C++.
   - cpp-plotly-plotter ([GitLab](https://gitlab.com/MusicScience37Projects/utility-libraries/cpp-plotly-plotter), [Mirror in GitHub](https://github.com/MusicScience37/cpp-plotly-plotter))
     : A C++ library for creating interactive plots using Plotly.
+- Tools
+  - FuncSketch ([GitLab](https://gitlab.com/MusicScience37Projects/tools/func-sketch), [Mirror in GitHub](https://github.com/MusicScience37/FuncSketch))
+    : A graphing calculator.
   - clang-tidy-checker ([GitLab](https://gitlab.com/MusicScience37Projects/tools/clang-tidy-checker), [Mirror in GitHub](https://github.com/MusicScience37/clang-tidy-checker))
     : A tool for checking C / C++ source codes using clang-tidy.
-- Docker Images
-  - pipenv-docker ([GitLab](https://gitlab.com/MusicScience37Projects/docker/pipenv-docker), [Mirror in GitHub](https://github.com/MusicScience37/pipenv-docker))
-    : Docker image for pipenv.
-  - texlive-pipenv-docker ([GitLab](https://gitlab.com/MusicScience37Projects/docker/texlive-pipenv-docker))
-    : Docker image for TeXLive and Pipenv.
-  - sphinx-doxygen-docker ([GitLab](https://gitlab.com/MusicScience37Projects/docker/sphinx-doxygen-docker), [Mirror in GitHub](https://github.com/MusicScience37/sphinx-doxygen-docker))
-    : Docker image for Sphinx and Doxygen.
 - Others
   - MusicScience37 ([GitLab](https://gitlab.com/MusicScience37/MusicScience37), [Mirror in GitHub](https://github.com/MusicScience37/MusicScience37))
     : Repository for my profile, including this README.
