@@ -135,7 +135,7 @@ msgstr ""
 
 #: ../../source/software/repositories.rst:57
 msgid "ツール"
-msgstr ""
+msgstr "Tools"
 
 #: ../../source/software/repositories.rst:59
 msgid ""
