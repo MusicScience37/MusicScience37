@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicScience37 \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-14 06:18+0000\n"
+"POT-Creation-Date: 2026-11-01 14:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Kenta Kabashima <kenta_program37@hotmail.co.jp>\n"
 "Language: en\n"
@@ -18,7 +18,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 
 #: ../../source/software/repositories.rst:4
 msgid "主なリポジトリ一覧"
@@ -69,8 +69,8 @@ msgstr ""
 "/numerical-collection-cpp>`__]"
 
 #: ../../source/software/repositories.rst:29
-msgid "C++ ライブラリ・ツール"
-msgstr "C++ Libraries and Tools"
+msgid "C++ ライブラリ"
+msgstr "C++ Libraries"
 
 #: ../../source/software/repositories.rst:31
 msgid ""
@@ -79,10 +79,11 @@ msgid ""
 "bench>`__] [`GitHub (Mirror) <https://github.com/MusicScience37/cpp-stat-"
 "bench>`__]"
 msgstr ""
-"cpp-stat-bench : A benchmark library with statistical analysis and plotting capabilities. "
-"(C++) [`GitLab <https://gitlab.com/MusicScience37Projects"
-"/utility-libraries/cpp-stat-bench>`__] [`GitHub (Mirror) "
-"<https://github.com/MusicScience37/cpp-stat-bench>`__]"
+"cpp-stat-bench : A benchmark library with statistical analysis and "
+"plotting capabilities. (C++) [`GitLab "
+"<https://gitlab.com/MusicScience37Projects/utility-libraries/cpp-stat-"
+"bench>`__] [`GitHub (Mirror) <https://github.com/MusicScience37/cpp-stat-"
+"bench>`__]"
 
 #: ../../source/software/repositories.rst:36
 msgid ""
@@ -127,12 +128,26 @@ msgid ""
 "/cpp-plotly-plotter>`__] [`GitHub (Mirror) "
 "<https://github.com/MusicScience37/cpp-plotly-plotter>`__]"
 msgstr ""
-"cpp-plotly-plotter : A C++ library for creating interactive plots using Plotly. "
-"(C++) [`GitLab <https://gitlab.com/MusicScience37Projects/utility-"
-"libraries/cpp-plotly-plotter>`__] [`GitHub (Mirror) "
+"cpp-plotly-plotter : A C++ library for creating interactive plots using "
+"Plotly. (C++) [`GitLab <https://gitlab.com/MusicScience37Projects"
+"/utility-libraries/cpp-plotly-plotter>`__] [`GitHub (Mirror) "
 "<https://github.com/MusicScience37/cpp-plotly-plotter>`__]"
 
-#: ../../source/software/repositories.rst:56
+#: ../../source/software/repositories.rst:57
+msgid "ツール"
+msgstr "Tools"
+
+#: ../../source/software/repositories.rst:59
+msgid ""
+"FuncSketch : グラフ電卓（Python, C++） [`GitLab "
+"<https://gitlab.com/MusicScience37Projects/tools/func-sketch>`__] "
+"[`GitHub (Mirror) <https://github.com/MusicScience37/FuncSketch>`__]"
+msgstr ""
+"FuncSketch : A graphing calculator. (Python, C++) [`GitLab "
+"<https://gitlab.com/MusicScience37Projects/tools/func-sketch>`__] "
+"[`GitHub (Mirror) <https://github.com/MusicScience37/FuncSketch>`__]"
+
+#: ../../source/software/repositories.rst:64
 msgid ""
 "clang-tidy-checker : C++ のソースコードに対して `Clang-Tidy "
 "<https://clang.llvm.org/extra/clang-tidy/>`_ によるチェックを行うツール（Python） "
@@ -146,47 +161,11 @@ msgstr ""
 "tidy-checker>`__] [`GitHub (Mirror) <https://github.com/MusicScience37"
 "/clang-tidy-checker>`__]"
 
-#: ../../source/software/repositories.rst:64
-msgid "Docker イメージ"
-msgstr "Docker Images"
-
-#: ../../source/software/repositories.rst:66
-msgid ""
-"pipenv-docker : Pipenv を使用するための Docker イメージ [`GitLab "
-"<https://gitlab.com/MusicScience37Projects/docker/pipenv-docker>`__] "
-"[`GitHub (Mirror) <https://github.com/MusicScience37/pipenv-docker>`__]"
-msgstr ""
-"pipenv-docker : Docker image for using Pipenv. [`GitLab "
-"<https://gitlab.com/MusicScience37Projects/docker/pipenv-docker>`__] "
-"[`GitHub (Mirror) <https://github.com/MusicScience37/pipenv-docker>`__]"
-
-#: ../../source/software/repositories.rst:71
-msgid ""
-"texlive-pipenv-docker : TeXLive と Pipenv を使用するための Docker イメージ [`GitLab "
-"<https://gitlab.com/MusicScience37Projects/docker/texlive-pipenv-"
-"docker>`__]"
-msgstr ""
-"texlive-pipenv-docker : Docker image for using TeXLive and Pipenv. "
-"[`GitLab <https://gitlab.com/MusicScience37Projects/docker/texlive-"
-"pipenv-docker>`__]"
-
-#: ../../source/software/repositories.rst:75
-msgid ""
-"sphinx-doxygen-docker : Sphinx と Doxygen を使用するための Docker イメージ [`GitLab "
-"<https://gitlab.com/MusicScience37Projects/docker/sphinx-doxygen-"
-"docker>`__] [`GitHub (Mirror) <https://github.com/MusicScience37/sphinx-"
-"doxygen-docker>`__]"
-msgstr ""
-"sphinx-doxygen-docker : Docker image for using Sphinx and Doxygen. "
-"[`GitLab <https://gitlab.com/MusicScience37Projects/docker/sphinx-"
-"doxygen-docker>`__] [`GitHub (Mirror) <https://github.com/MusicScience37"
-"/sphinx-doxygen-docker>`__]"
-
-#: ../../source/software/repositories.rst:81
+#: ../../source/software/repositories.rst:72
 msgid "その他"
 msgstr "Others"
 
-#: ../../source/software/repositories.rst:83
+#: ../../source/software/repositories.rst:74
 msgid ""
 "MusicScience37 : 本ページのリポジトリ（Sphinx） [`Web "
 "<https://www.musicscience37.com/ja/>`__] [`GitLab "
@@ -198,7 +177,7 @@ msgstr ""
 "<https://gitlab.com/MusicScience37/MusicScience37>`__] [`GitHub (Mirror) "
 "<https://github.com/MusicScience37/MusicScience37>`__]"
 
-#: ../../source/software/repositories.rst:89
+#: ../../source/software/repositories.rst:80
 msgid ""
 "TIL : 日々の学んだことを書き込んでいくページ（Sphinx） [`Web "
 "<https://til.musicscience37.com/>`__] [`GitLab "
@@ -210,7 +189,7 @@ msgstr ""
 "<https://gitlab.com/MusicScience37/til>`__] [`GitHub (Mirror) "
 "<https://github.com/MusicScience37/TIL>`__]"
 
-#: ../../source/software/repositories.rst:95
+#: ../../source/software/repositories.rst:86
 msgid ""
 "My Cheat Sheets : 私が欲しいと思ったチートシートを作成するリポジトリ（LaTeX） [`Web "
 "<https://cheatsheets.musicscience37.com/>`__] [`GitLab "
@@ -220,7 +199,7 @@ msgstr ""
 "[`Web <https://cheatsheets.musicscience37.com/>`__] [`GitLab "
 "<https://gitlab.com/MusicScience37Projects/documents/my-cheat-sheets>`__]"
 
-#: ../../source/software/repositories.rst:100
+#: ../../source/software/repositories.rst:91
 msgid ""
 "LaTeX Image Generator : LaTeX で数式などの画像を生成するツール（Python） [`GitLab "
 "<https://gitlab.com/MusicScience37Projects/tools/latex-image-"

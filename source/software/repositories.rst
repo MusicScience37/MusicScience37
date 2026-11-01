@@ -25,7 +25,7 @@
   [`GitLab <https://gitlab.com/MusicScience37Projects/numerical-analysis/numerical-collection-cpp>`__]
   [`GitHub (Mirror) <https://github.com/MusicScience37/numerical-collection-cpp>`__]
 
-C++ ライブラリ・ツール
+C++ ライブラリ
 ------------------------------
 
 - cpp-stat-bench
@@ -53,29 +53,20 @@ C++ ライブラリ・ツール
   [`GitLab <https://gitlab.com/MusicScience37Projects/utility-libraries/cpp-plotly-plotter>`__]
   [`GitHub (Mirror) <https://github.com/MusicScience37/cpp-plotly-plotter>`__]
 
+ツール
+--------------------
+
+- FuncSketch
+  : グラフ電卓（Python, C++）
+  [`GitLab <https://gitlab.com/MusicScience37Projects/tools/func-sketch>`__]
+  [`GitHub (Mirror) <https://github.com/MusicScience37/FuncSketch>`__]
+
 - clang-tidy-checker
   : C++ のソースコードに対して
   `Clang-Tidy <https://clang.llvm.org/extra/clang-tidy/>`_
   によるチェックを行うツール（Python）
   [`GitLab <https://gitlab.com/MusicScience37Projects/tools/clang-tidy-checker>`__]
   [`GitHub (Mirror) <https://github.com/MusicScience37/clang-tidy-checker>`__]
-
-Docker イメージ
-------------------------
-
-- pipenv-docker
-  : Pipenv を使用するための Docker イメージ
-  [`GitLab <https://gitlab.com/MusicScience37Projects/docker/pipenv-docker>`__]
-  [`GitHub (Mirror) <https://github.com/MusicScience37/pipenv-docker>`__]
-
-- texlive-pipenv-docker
-  : TeXLive と Pipenv を使用するための Docker イメージ
-  [`GitLab <https://gitlab.com/MusicScience37Projects/docker/texlive-pipenv-docker>`__]
-
-- sphinx-doxygen-docker
-  : Sphinx と Doxygen を使用するための Docker イメージ
-  [`GitLab <https://gitlab.com/MusicScience37Projects/docker/sphinx-doxygen-docker>`__]
-  [`GitHub (Mirror) <https://github.com/MusicScience37/sphinx-doxygen-docker>`__]
 
 その他
 ---------------

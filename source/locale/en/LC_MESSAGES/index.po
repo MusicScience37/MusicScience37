@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MusicScience37 \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-01-23 14:48+0000\n"
+"POT-Creation-Date: 2026-11-01 14:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Kenta Kabashima <kenta_program37@hotmail.co.jp>\n"
 "Language: en\n"
@@ -18,13 +18,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 
-#: ../../source/index.rst:14 ../../source/index.rst:78
+#: ../../source/index.rst:14 ../../source/index.rst:85
 msgid "ソフトウェア開発"
 msgstr "Software Development"
 
-#: ../../source/index.rst:62 ../../source/index.rst:85
+#: ../../source/index.rst:69 ../../source/index.rst:92
 msgid "音楽"
 msgstr "Music"
 
@@ -113,10 +113,24 @@ msgstr ""
 "hash-tables>`__]"
 
 #: ../../source/index.rst:46
+msgid "ツール"
+msgstr "Tools"
+
+#: ../../source/index.rst:48
+msgid ""
+"FuncSketch : グラフ電卓 [`GitLab "
+"<https://gitlab.com/MusicScience37Projects/tools/func-sketch>`__] "
+"[`GitHub (Mirror) <https://github.com/MusicScience37/FuncSketch>`__]"
+msgstr ""
+"FuncSketch : A graphing calculator. [`GitLab "
+"<https://gitlab.com/MusicScience37Projects/tools/func-sketch>`__] "
+"[`GitHub (Mirror) <https://github.com/MusicScience37/FuncSketch>`__]"
+
+#: ../../source/index.rst:53
 msgid "その他"
 msgstr "Others"
 
-#: ../../source/index.rst:48
+#: ../../source/index.rst:55
 msgid ""
 "TIL : 日々の学んだことを書き込んでいくページ [`Web <https://til.musicscience37.com/>`__] "
 "[`GitLab <https://gitlab.com/MusicScience37/til>`__] [`GitHub (Mirror) "
@@ -127,7 +141,7 @@ msgstr ""
 "<https://gitlab.com/MusicScience37/til>`__] [`GitHub (Mirror) "
 "<https://github.com/MusicScience37/TIL>`__]"
 
-#: ../../source/index.rst:54
+#: ../../source/index.rst:61
 msgid ""
 "My Cheat Sheets : 私が欲しいと思ったチートシートを作成するリポジトリ [`Web "
 "<https://cheatsheets.musicscience37.com/>`__] [`GitLab "
@@ -137,27 +151,27 @@ msgstr ""
 "<https://cheatsheets.musicscience37.com/>`__] [`GitLab "
 "<https://gitlab.com/MusicScience37Projects/documents/my-cheat-sheets>`__]"
 
-#: ../../source/index.rst:59
+#: ../../source/index.rst:66
 msgid ":ref:`software_repositories`"
 msgstr ""
 
-#: ../../source/index.rst:64
+#: ../../source/index.rst:71
 msgid "テノール（2013年～）"
 msgstr "Tenor (since 2013)"
 
-#: ../../source/index.rst:65
+#: ../../source/index.rst:72
 msgid "ホルン（2007年～2010年、2013年～2017年）"
 msgstr "Horn (2007-2010, 2013-2017)"
 
-#: ../../source/index.rst:66
+#: ../../source/index.rst:73
 msgid "作編曲（時期不明～）"
 msgstr "Composition and arrangement (since unknown time)"
 
-#: ../../source/index.rst:69
+#: ../../source/index.rst:76
 msgid "アイコン"
 msgstr "My Icon"
 
-#: ../../source/index.rst:71
+#: ../../source/index.rst:78
 msgid ""
 "本ページにも使用している私のアイコンについては `KIcon "
 "<https://gitlab.com/MusicScience37/kicon>`_ を参照。"

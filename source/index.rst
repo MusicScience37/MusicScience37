@@ -43,6 +43,13 @@ MusicScience37
     [`GitLab <https://gitlab.com/MusicScience37Projects/utility-libraries/cpp-hash-tables>`__]
     [`GitHub (Mirror) <https://github.com/MusicScience37/cpp-hash-tables>`__]
 
+- ツール
+
+  - FuncSketch
+    : グラフ電卓
+    [`GitLab <https://gitlab.com/MusicScience37Projects/tools/func-sketch>`__]
+    [`GitHub (Mirror) <https://github.com/MusicScience37/FuncSketch>`__]
+
 - その他
 
   - TIL
