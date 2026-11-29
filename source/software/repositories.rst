@@ -80,7 +80,7 @@ C++ ライブラリ
 - TIL
   : 日々の学んだことを書き込んでいくページ（Sphinx）
   [`Web <https://til.musicscience37.com/>`__]
-  [`GitLab <https://gitlab.com/MusicScience37/til>`__]
+  [`GitLab <https://gitlab.com/MusicScience37Projects/documents/til>`__]
   [`GitHub (Mirror) <https://github.com/MusicScience37/TIL>`__]
 
 - My Cheat Sheets

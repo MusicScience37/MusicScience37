@@ -55,7 +55,7 @@ MusicScience37
   - TIL
     : 日々の学んだことを書き込んでいくページ
     [`Web <https://til.musicscience37.com/>`__]
-    [`GitLab <https://gitlab.com/MusicScience37/til>`__]
+    [`GitLab <https://gitlab.com/MusicScience37Projects/documents/til>`__]
     [`GitHub (Mirror) <https://github.com/MusicScience37/TIL>`__]
 
   - My Cheat Sheets
@@ -76,7 +76,7 @@ MusicScience37
 ------------------
 
 本ページにも使用している私のアイコンについては
-`KIcon <https://gitlab.com/MusicScience37/kicon>`_
+`KIcon <https://gitlab.com/MusicScience37Projects/documents/kicon>`_
 を参照。
 
 .. image:: https://kicon.musicscience37.com/KIcon.svg

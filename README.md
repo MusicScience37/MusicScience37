@@ -42,7 +42,7 @@ Software development as a hobby.
 - Others
   - MusicScience37 ([GitLab](https://gitlab.com/MusicScience37/MusicScience37), [Mirror in GitHub](https://github.com/MusicScience37/MusicScience37))
     : Repository for my profile, including this README.
-  - TIL ([GitLab](https://gitlab.com/MusicScience37/til), [Mirror in GitHub](https://github.com/MusicScience37/TIL))
+  - TIL ([GitLab](https://gitlab.com/MusicScience37Projects/documents/til), [Mirror in GitHub](https://github.com/MusicScience37/TIL))
     : 日々の学んだことを書き込んでいくページ
   - My Cheat Sheets ([GitLab](https://gitlab.com/MusicScience37Projects/documents/my-cheat-sheets))
     : 私が欲しいと思ったチートシートを作成するリポジトリ
